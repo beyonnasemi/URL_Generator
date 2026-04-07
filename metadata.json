@@ -1,0 +1,5 @@
+{
+  "name": "URL Shortener & QR Generator",
+  "description": "A tool to shorten URLs using TinyURL and generate downloadable QR codes.",
+  "requestFramePermissions": []
+}
